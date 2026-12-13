@@ -1,3 +1,4 @@
+[hidden]{display:none!important}
 :root{
   --bg:#FBF7F2;--card:#FFFFFF;--ink:#1D1A17;--ink2:#5B544C;--ink3:#9A9087;--line:#ECE4DA;--soft:#F4EEE6;
   --accent:#FF6B4A;--ok:#2BB673;--mid:#F5B82E;--no:#CFC7BD;
@@ -39,7 +40,7 @@ button{font:inherit;color:inherit}
 @media (hover:hover){.game:hover{transform:translateY(-2px)}}
 .art{flex:none;width:72px;height:72px;border-radius:18px;background:var(--g);display:flex;align-items:center;justify-content:center;gap:4px;color:#fff;font-weight:850;font-size:1.35rem}
 .art span{width:28px;height:34px;border-radius:8px;background:rgba(255,255,255,.22);display:grid;place-items:center}
-.art.grid4{display:grid;grid-template-columns:1fr 1fr;padding:14px;gap:6px}
+.art.grid4{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;padding:14px;gap:6px}
 .art.grid4 i{border-radius:6px;background:rgba(255,255,255,.35)}.art.grid4 i:first-child{background:#fff}
 .txt h2{margin:0;font-size:1.2rem;letter-spacing:-.03em}
 .txt p{margin:.15em 0 .45em;color:var(--ink2);font-size:.92rem;line-height:1.4}
