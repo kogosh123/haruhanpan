@@ -53,7 +53,7 @@
   }
   function showStats() {
     HP.modal(`<h2>초성다섯 기록</h2><p class="small">별 3개 이상이면 성공으로 쳐요</p>${HP.statsHtml(G, 6, ["0개", "1개", "2개", "3개", "4개", "5개"])}<p class="next">다음 문제까지 <b data-cd></b></p><button class="btn primary" id="sh2">결과 공유하기</button>`);
-    const cd = document.querySelector("[data-cd]"); const t = () => cd.textContent = HP.fmt(HP.msToNext()); t(); setInterval(t, 1000);
+    const cd = document.querySelector("[data-cd]"); const t = () => cd.textContent = HP.fmt(HP.msToNext()); t(); clearInterval(window.__cdT); window.__cdT = setInterval(t, 1000);
     $("sh2").onclick = () => HP.share(shareText(), "chosung.html");
   }
   $("cs-share").onclick = () => HP.share(shareText(), "chosung.html");

@@ -74,17 +74,17 @@ button{font:inherit;color:inherit}
 /* 두글자 */
 .dg-board{display:grid;gap:8px}
 .dg-row{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.dg-card{height:84px;border-radius:16px;background:var(--card);border:2px solid var(--line);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;animation:pop .25s ease}
-.dg-row.empty .dg-card{background:transparent;border-style:dashed;animation:none;height:84px}
+.dg-card{height:74px;border-radius:16px;background:var(--card);border:2px solid var(--line);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;animation:pop .25s ease}
+.dg-row.empty .dg-card{background:transparent;border-style:dashed;animation:none;height:40px;border-radius:12px}
 .dg-card.hit{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 10%,var(--card))}
 .syl{font-size:1.75rem;font-weight:850;line-height:1}
 .pips{display:flex;gap:5px}
 .pips i,.legend i{font-style:normal;display:grid;place-items:center;width:28px;height:24px;border-radius:7px;font-size:.82rem;font-weight:800;color:#fff}
 .p-g{background:var(--ok)}.p-y{background:var(--mid)}.p-x{background:var(--no);color:var(--ink2)!important}
 .keys{display:grid;gap:6px;margin-top:6px}
-.kl{display:flex;flex-wrap:wrap;gap:5px;justify-content:center}
-.k{min-width:30px;height:32px;padding:0 6px;border-radius:8px;display:grid;place-items:center;background:var(--soft);font-weight:700;font-size:.9rem;color:var(--ink2)}
-.k-g{background:var(--ok);color:#fff}.k-y{background:var(--mid);color:#fff}.k-x{background:transparent;color:var(--ink3);text-decoration:line-through;opacity:.6}
+.kl{display:flex;flex-wrap:nowrap;gap:4px;justify-content:center}
+.k{flex:1 1 0;min-width:0;max-width:34px;height:32px;padding:0;border-radius:8px;display:grid;place-items:center;background:var(--soft);font-weight:700;font-size:.9rem;color:var(--ink2)}
+.k-g{background:var(--ok);color:#fff}.k-y{background:var(--mid);color:#fff}.k-x{background:transparent;color:var(--ink3);opacity:.35}
 .legend{list-style:none;padding:0;display:grid;gap:8px}.legend li{display:flex;gap:10px;align-items:center}
 
 /* 네묶음 */

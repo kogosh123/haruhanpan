@@ -13,7 +13,7 @@ const head = ({ title, desc, path = "", theme = "#FF6B4A" }) => `<!doctype html>
 <link rel="canonical" href="${BASE}${path}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="하루한판">
 <meta property="og:title" content="${title}"><meta property="og:description" content="${desc}">
-<meta property="og:url" content="${BASE}${path}"><meta property="og:image" content="${BASE}assets/og.png">
+<meta property="og:url" content="${BASE}${path}"><meta property="og:image" content="${BASE}assets/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="하루한판 · 매일 새로 열리는 한국어 퍼즐">
 <meta property="og:locale" content="ko_KR"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net">
@@ -59,7 +59,7 @@ fs.writeFileSync(out("index.html"), head({ title: "하루한판 · 매일 새로
     if(s&&s.done){done++;e.textContent="오늘 완료 ✓";a.classList.add("done");}else if(s&&((s.guesses||s.tries||s.res||[]).length||s.tries>0)){e.textContent="이어서 풀기";}else{e.textContent="시작하기";}
     best=Math.max(best,HP.liveStreak(g));});
   const el=document.getElementById("streak");
-  if(done||best){el.hidden=false;el.innerHTML=(done===3?"오늘 세 판 다 풀었어요 🎉":"오늘 "+done+" / 3판")+(best?" · 최고 "+best+"일 연속 중":"");}
+  if(done||best){el.hidden=false;el.innerHTML=(done===3?"오늘 세 판 다 풀었어요":"오늘 "+done+" / 3판")+(best?" · 최고 "+best+"일 연속 중":"");}
 })();
 </script>`);
 
@@ -86,7 +86,7 @@ fs.writeFileSync(out("nemukkeum.html"), head({ title: "네묶음 · 하루한판
   <div id="nm-controls"><p id="nm-lives" class="lives"></p>
   <div class="row3"><button class="btn" id="nm-shuffle">섞기</button><button class="btn" id="nm-clear">선택 해제</button><button class="btn primary" id="nm-submit">묶기</button></div></div>
   <div id="nm-end" class="end" hidden><p class="msg"></p><button class="btn primary" id="nm-share">결과 공유하기</button><a class="btn" href="./">다른 판 하러 가기</a></div>
-  <template id="nm-howto"><h2>네묶음 하는 법</h2><p>낱말 16개 속에 공통점이 있는 묶음 네 개가 숨어 있어요.</p><p>넷을 고르고 <b>묶기</b>를 누르세요. 맞으면 묶음 이름이 나와요.</p><p>틀릴 기회는 4번이에요. 셋만 맞으면 "하나만 빼면 돼요"라고 알려 줘요.</p><p class="small">헷갈리게 하는 낱말이 꼭 섞여 있어요. 한 낱말은 한 묶음에만 들어가요.</p></template>
+  <template id="nm-howto"><h2>네묶음 하는 법</h2><p>낱말 16개 속에 공통점이 있는 묶음 네 개가 숨어 있어요.</p><p>넷을 고르고 <b>묶기</b>를 누르세요. 맞으면 묶음 이름이 나와요.</p><p>틀릴 기회는 4번이에요. 셋만 맞으면 "하나만 빼면 돼요"라고 알려 줘요.</p><p class="small">두 묶음에 다 어울려 보이는 낱말도 있어요. 그래도 한 낱말은 한 묶음에만 들어가요.</p></template>
 </main>` + foot + scripts("nemukkeum.js"));
 
 // 초성다섯

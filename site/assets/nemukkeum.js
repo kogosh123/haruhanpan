@@ -63,7 +63,7 @@
   }
   function showStats() {
     HP.modal(`<h2>네묶음 기록</h2>${HP.statsHtml(G, 4, ["완벽", "실수 1", "실수 2", "실수 3"])}<p class="next">다음 문제까지 <b data-cd></b></p><button class="btn primary" id="sh2">결과 공유하기</button>`);
-    const cd = document.querySelector("[data-cd]"); const t = () => cd.textContent = HP.fmt(HP.msToNext()); t(); setInterval(t, 1000);
+    const cd = document.querySelector("[data-cd]"); const t = () => cd.textContent = HP.fmt(HP.msToNext()); t(); clearInterval(window.__cdT); window.__cdT = setInterval(t, 1000);
     $("sh2").onclick = () => HP.share(shareText(), "nemukkeum.html");
   }
   $("nm-share").onclick = () => HP.share(shareText(), "nemukkeum.html");

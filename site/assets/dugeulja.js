@@ -51,7 +51,7 @@
   }
   function showStats() {
     HP.modal(`<h2>두글자 기록</h2>${HP.statsHtml(G, MAX)}<p class="next">다음 문제까지 <b data-cd></b></p><button class="btn primary" id="sh2">결과 공유하기</button>`);
-    const cd = document.querySelector("[data-cd]"); const t = () => cd.textContent = HP.fmt(HP.msToNext()); t(); setInterval(t, 1000);
+    const cd = document.querySelector("[data-cd]"); const t = () => cd.textContent = HP.fmt(HP.msToNext()); t(); clearInterval(window.__cdT); window.__cdT = setInterval(t, 1000);
     document.getElementById("sh2").onclick = () => HP.share(shareText(), "dugeulja.html");
   }
   form.addEventListener("submit", e => {
