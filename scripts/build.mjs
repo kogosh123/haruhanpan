@@ -98,7 +98,7 @@ fs.writeFileSync(out("chosung.html"), head({ title: "초성다섯 · 하루한�
   <form id="cs-form" class="ask" autocomplete="off"><input id="cs-input" lang="ko" placeholder="정답 쓰기" aria-label="정답 입력" enterkeyhint="done"><button class="btn primary">확인</button></form>
   <div class="row2"><button class="btn" id="cs-hint">첫 글자 보기</button><button class="btn ghost" id="cs-skip">모르겠어요</button></div></div>
   <div id="cs-end" class="end" hidden><p class="msg"></p><ol id="cs-review" class="review"></ol><button class="btn primary" id="cs-share">결과 공유하기</button><a class="btn" href="./">다른 판 하러 가기</a></div>
-  <template id="cs-howto"><h2>초성다섯 하는 법</h2><p>주제와 초성을 보고 낱말을 맞혀요. 하루에 다섯 문제예요.</p><ul class="legend plain"><li>⭐ 힌트 없이 맞힘 (1점)</li><li>🌗 첫 글자를 보고 맞힘 (0.5점)</li><li>▫️ 못 맞힘</li></ul><p>한 문제에 기회는 3번이에요. 별이 3개 이상이면 연속 기록이 이어져요.</p></template>
+  <template id="cs-howto"><h2>초성다섯 하는 법</h2><p>주제와 초성을 보고 낱말을 맞혀요. 하루에 다섯 문제예요.</p><ul class="legend plain"><li>⭐ 힌트 없이 맞힘 (1점)</li><li>🌗 첫 글자를 보고 맞힘 (0.5점)</li><li>⬜ 못 맞힘</li></ul><p>한 문제에 기회는 3번이에요. 별이 3개 이상이면 연속 기록이 이어져요.</p></template>
 </main>` + foot + scripts("chosung.js"));
 
 // 소개, 개인정보

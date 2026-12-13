@@ -6,7 +6,7 @@
   const qs = HP.pick(HP.data.chosung);
   const st = HP.loadState(G, { i: 0, res: [], tries: 0, hint: false, done: false });
   const $ = id => document.getElementById(id);
-  const ICON = { s: "⭐", h: "🌗", f: "▫️" };
+  const ICON = { s: "⭐", h: "🌗", f: "⬜" };
 
   function render() {
     $("cs-dots").innerHTML = qs.map((_, k) => `<i class="${st.res[k] ? "r-" + st.res[k] : k === st.i && !st.done ? "now" : ""}"></i>`).join("");
